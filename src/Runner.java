@@ -41,7 +41,6 @@ public class Runner
 
         }
         
-
         Scanner userInput = new Scanner(System.in);
         ArrayList<String> teams = loadTeams(players);
         
@@ -606,6 +605,8 @@ public class Runner
                 System.out.println("This is not one of the options, please try again.");
             }
         }
+        userInput.close();
+        input.close();
     }
     
     public static void printMenu()
